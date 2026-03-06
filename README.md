@@ -27,3 +27,5 @@ After completing the lab, all connected devices should be able to communicate wi
 
 ## File
 `Lab 01 - Basic LAN connectivity and switching.pkt`
+<img width="1332" height="541" alt="image" src="https://github.com/user-attachments/assets/a1e1bdef-1574-4dca-83b4-764e6b43024e" />
+
